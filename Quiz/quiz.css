@@ -114,6 +114,15 @@ header button img {
     max-width: 600px;
     padding: 20px;
   }
+
+  #error-container button, #next-btn {
+    margin-top: 1rem;
+    width: 100%;
+    border: 1px solid black;
+    border-radius: 10rem;
+    font-size: 1.6rem;
+    padding: 0.5rem;
+  }
   
   .answer {
     display: block;

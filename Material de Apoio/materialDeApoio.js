@@ -5,12 +5,12 @@ document.addEventListener('DOMContentLoaded', () => {
   
     imagens.forEach(img => {
       img.addEventListener('click', () => {
-        modalImg.src = img.src; // pega a imagem clicada
-        modal.classList.add('show'); // mostra a modal
+        modalImg.src = img.src;
+        modal.classList.add('show');
       });
     });
   
-    // Fecha modal ao clicar fora da imagem
+    
     modal.addEventListener('click', (e) => {
       if(e.target !== modalImg) {
         modal.classList.remove('show');
